@@ -25,15 +25,15 @@ window.INVESTUDENT_ADS = [
   // Пример-заглушка. Включи enabled: true и подставь свои данные,
   // когда появится реальный спонсор.
   {
-    id: 'example',
+    id: 'investudent',
     enabled: true,
     position: 0,
     type: 'banner',
-    title: 'Пример спонсорского баннера',
-    subtitle: 'Здесь будет текст предложения',
-    image: 'ads/example.jpg',
-    href: 'https://example.com',
-    sponsor: 'Example',
+    title: 'ИНВЕстУДЕНТ',
+    subtitle: 'инвеСТудент',
+    image: 'banner.jpg',
+    href: 'https://nikpritter.github.io/100_rubels_every_day_site/',
+    sponsor: 'inveSTudent',
     erid: ''
   }
 ];
