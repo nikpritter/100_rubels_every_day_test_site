@@ -26,7 +26,7 @@ window.INVESTUDENT_ADS = [
   // когда появится реальный спонсор.
   {
     id: 'example',
-    enabled: false,
+    enabled: true,
     position: 0,
     type: 'banner',
     title: 'Пример спонсорского баннера',
